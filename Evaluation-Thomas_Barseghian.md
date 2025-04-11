@@ -134,7 +134,7 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 Justifications :
 
 - Les fichiers sont bien organisé et partagé mais elles ne respectent pas toutes une convention de nommage (Exemple : Les components en PascalCase et les routes en snake_case (ils ont utilisé des "-" et pas des "_" en plus))
-- Leurs commits sont frequents (192 commits), tous commentés et chaqu'un a pu travailler sur sa branche avant de le merge avec la branche master. Leur organisation sur git est optimale.
+- Leurs commits sont frequents (136 commits pour 4 personnes(je n'ai pas compté les commits par les A1 ou de M.Gossa)), tous commentés et chaqu'un a pu travailler sur sa branche avant de le merge avec la branche master. Leur organisation sur git est optimale.
 - M. Gossa est bien owner du git et le git est accessible à tous aucun problème là dessus 
 
 
