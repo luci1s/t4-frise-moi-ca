@@ -32,11 +32,13 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 – Comment fonctionne le système de partie publique ? Comment rejoint-on une partie publique ? A-t-on des lobbys que nous allons rejoindre ?
 
-– Faire une partie avec les fonctionnalités non implémentées dans le prototype et les problèmes non réglés pour l'instant (exemple : il n’y a pas de partie publique dans le prototype, il n'y a pas de chat, ...).
+– "Fonctionnalités et scénarios avancés" est une partie avec les fonctionnalités non implémentées dans le prototype et les problèmes non réglés pour l'instant mais certaines fonctionnalités qui se trouvent ailleurs dans le cahiers des charges n'ont pas encore été codé, il faudrait peut être les déplacé la dedans (exemple : il n'y a pas de chat de partie dans le prototype).
 
 – Le QR code pour rejoindre la partie n’est pas mentionné.
 
 – Une capture d’écran d’une partie en cours serait intéressante.
+
+- Il faudrait remplir la partie "référence" s'il n'y en a réellement pas, il faudrait le préciser
 
 # Propositions d'amélioration du jeu
 
@@ -44,9 +46,9 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 – Sélection du nombre de joueurs max avec des flèches. On peut écrire dans ce composant mais le 0 initial ne peut pas être effacé.
 
-– L’affichage pour téléphone doit être retravaillé.
+– L’affichage pour téléphone doit être retravaillé. Le jeu est presque injouable sur téléphone.
 
-– Le jeu est fait sur des sockets, donc recharger la page ou changer de page fait quitter la partie.
+– Le jeu est fait sur des sockets, donc recharger la page ou changer de page fait quitter la partie. Il serait interressant de trouver une solution à ce problème.
 
 – L’affichage du jeu sur Chrome n’est pas bon.
 
@@ -54,7 +56,7 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 – Mettre une limite de temps par tour (peut-être une option durant la création de la partie ?)
 
-– Il faut cliquer sur la pioche pour prendre la carte (et comme on ne sait pas quand c’est notre tour, on est obligé de cliquer tout le temps pour savoir si on doit jouer ou pas).
+– Il faut cliquer sur la pioche pour prendre la carte (et comme on ne sait pas quand c’est notre tour, on est obligé de cliquer tout le temps pour savoir si on doit jouer ou non).
 
 – La carte qui se pose n’affiche pas la date de l’événement.
 
@@ -131,6 +133,11 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 Justifications :
 
+- Les fichiers sont bien organisé et partagé mais elles ne respectent pas toutes une convention de nommage (Exemple : Les components en PascalCase et les routes en snake_case (ils ont utilisé des "-" et pas des "_" en plus))
+- Leurs commits sont frequents (192 commits), tous commentés et chaqu'un a pu travailler sur sa branche avant de le merge avec la branche master. Leur organisation sur git est optimale.
+- M. Gossa est bien owner du git et le git est accessible à tous aucun problème là dessus 
+
+
 ## Prototype
 - Installation
   - [x] Le prototype s'installe sans effort.
@@ -149,26 +156,32 @@ Justifications :
   - [ ] Les instructions de jeu sont sous forme d'un manuel ou d'un tutoriel à part.
   - [ ] Les instructions de jeu ne sont pas données.
 - Transmission du concept
-  - [x] J'ai appris quelque chose en jouant.
-  - [ ] J'ai eu de l'intérêt en jouant, mais sans rien apprendre.
+  - [ ] J'ai appris quelque chose en jouant.
+  - [x] J'ai eu de l'intérêt en jouant, mais sans rien apprendre.
   - [ ] Je n'ai pas eu d'intérêt en jouant.
 
 Résumer en une phrase ce que vous avez éventuellement appris :
 
+Le jeu est amusant mais je trouve ça difficile de réellement retenir les dates de ces évenements uniquement avec ce jeu. Le jeu permet de voir les étapes par lesquelles le service publique est passé mais je n'ai pas réellement appris quelque chose.
+
 Autres justifications :
+
+- Le prototype n'a pas besoin d'être installé puisque c'est du web mais en cliquant sur le lien le prototype se lance.
+- En un click la partie se crée
+- Quelques problemes comme l'affichage pour téléphone et sur le navigateur Chrome. Les dates qui ne s'affichent pas une fois la carte placé,le tour qui n'est pas indiqué,... (voir la partie "Propositions d'amélioration du jeu" pour plus d'information). Une partie de ses problemes a été réglé après qu'on le leur mentionne. 
 
 ## Présentation README.md
 
 - Présentation du projet
   - [ ] Cette partie est informative et succincte (1 phrase).
-  - [ ] Cette partie est informative.
+  - [x] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Captures d'écran
-  - [ ] Plusieurs captures d'écran soignées sont données.
+  - [x] Plusieurs captures d'écran soignées sont données.
   - [ ] Une capture d'écran est donnée.
   - [ ] Aucune capture d'écran n'est donnée.
 - Procédures d'installation et d'exécution
-  - [ ] Cette partie est informative et succincte (1 phrase).
+  - [x] Cette partie est informative et succincte (1 phrase).
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 
@@ -177,45 +190,46 @@ Autres justifications :
 Pour un exemple de ce qui est attenu, voir https://gitlab.unistra.fr/T234/t4-exemple
 
 - Objectifs pédagogiques
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Objectifs pédagogiques avancés 
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Références
   - [ ] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
-  - [ ] Cette partie n'est pas informative.
+  - [x] Cette partie n'est pas informative.
 - Description des fonctionnalités (hors interface et actions)
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Interface
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Actions du joueur
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Scénarios
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Contraintes de développement
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 - Fonctionnalités et scénarios avancés
-  - [ ] Cette partie est informative et correspond au style de l'exemple.
+  - [x] Cette partie est informative et correspond au style de l'exemple.
   - [ ] Cette partie est informative.
   - [ ] Cette partie n'est pas informative.
 
 
-## Résultat T4
-- Total d'item « Excellent » (2 point) : 
-- Total d'item « Satisfaisant » (1 point) : 
-- Total d'item « Insatisfaisant » (0 point) :
+## Résultat T4     
+- Total d'item « Excellent » (2 point) : 15
+- Total d'item « Satisfaisant » (1 point) : 4
+- Total d'item « Insatisfaisant » (0 point) : 1
 - total des points (sur 50) :
+(Sans compter les 10 points attribué par M. Gossa on est à 34/50)
