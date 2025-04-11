@@ -14,21 +14,21 @@
 ## Instructions de fork :
 
 - Forker ce dépôt avec le bouton en haut à droite.
-- Le nommer du code complet du groupe T4.
+- Le nommer avec le code complet du groupe T4.
 - Ajouter le lien dans le document des groupes.
 - Supprimer les instructions de fork du `README.md`.
 
 ## Présentation du projet
 
-**"Frise-Moi-ça !"** est un jeu web pédagogique où l'objectif du jeu est de construire une frise historique des services publics en plaçant correctement des cartes dans l'ordre chronologique.
+**"Frise-Moi-ça !"** est un jeu web pédagogique où l'objectif est de construire une frise historique des services publics en plaçant correctement des cartes dans l'ordre chronologique.
 
 Le premier joueur à atteindre le nombre de points requis gagne la partie.
 
 ### Captures d'écran :
 
-![Écran de jeu](/image/image_ecran_home.png)
-![Écran d'accueil](/image/image_ecran_create.png)
-![Écran d'attente](/image/image_waiting_room.png)
+![Écran de jeu](/image/image_ecran_home.png)  
+![Écran d'accueil](/image/image_ecran_create.png)  
+![Écran d'attente](/image/image_waiting_room.png)  
 ![Écran de fin](/image/image_ecran_de_fin.png)
 
 ### Procédures d'installation et d'exécution
@@ -55,11 +55,13 @@ Il suffit simplement de se rendre sur ce lien : [https://t4-frise-moi-ca.vercel.
 
 ### Références
 
+[https://seafile.unistra.fr/f/abd3d4b92e684b6dafdf/](https://seafile.unistra.fr/f/abd3d4b92e684b6dafdf/)
+
 ### Description des fonctionnalités
 
 #### Simulation
 
-Une carte est tirée au sort et posée dans la frise centrale. Elle sert de point de départ.
+Une carte est tirée au sort et posée dans la frise centrale. Elle sert de point de départ.  
 Chaque joueur, à tour de rôle :
 - Pioche une carte décrivant une étape historique, mais sans voir sa date.
 - Dispose cette carte dans la frise centrale (à gauche, à droite ou entre deux cartes déjà posées).
@@ -82,14 +84,19 @@ Chaque carte a deux faces :
 - Écran d'accueil avec choix entre créer et rejoindre une partie.
 - Formulaire pour créer une partie.
 - Formulaire pour rejoindre une partie.
-- Écran d'attente des joueurs.
+- Écran d'attente des joueurs :
+  - Liste des joueurs
+  - Bouton "Quitter"
+  - QR code permettant de rejoindre directement la partie
 - Écran principal de jeu avec :
   - Une pioche.
   - La frise chronologique du joueur actuel.
   - La carte du joueur actuel, avec son nom et ses points.
   - Les noms et les points des autres joueurs.
+  - Un indicateur sur le joueur qui a le tour.
+  - Un retour visuel qui indique si le placement est correct ou non (non implémenté).
   - Un bouton "Quitter".
-- Écran de fin avec :
+- Écran de fin avec : (codé mais pas implémenté)
   - Boutons pour revenir au menu ou relancer une partie.
   - Podium affichant les statistiques des trois premiers joueurs.
 
@@ -117,15 +124,13 @@ Chaque carte a deux faces :
 - Les joueurs doivent pouvoir jouer à partir de n'importe quel ordinateur disposant d'une connexion internet.
 - Plusieurs parties peuvent se jouer en même temps.
 - Jusqu'à 10 joueurs peuvent jouer dans la même partie.
-- Possibilité de créer des parties publiques ou privées.
+- Possibilité de créer des parties privées.
 - Les parties privées doivent être protégées par un mot de passe ou un code unique.
-- Ajout d'un mode spectateur pour permettre à des utilisateurs de suivre une partie en cours.
-- Intégration d'un chat en ligne pour permettre aux joueurs de communiquer pendant la partie.
 
 #### Accessibilité
 
-- Le jeu doit être compatible avec les navigateurs modernes (Chrome, Firefox, Edge, Safari).
-- Le jeu doit être responsive et fonctionner sur mobile, tablette et ordinateur.
+- Le jeu doit être compatible avec les navigateurs modernes (Chrome, Firefox, Edge, Safari). (à améliorer)
+- Le jeu doit être responsive et fonctionner sur mobile, tablette et ordinateur. (à améliorer)
 
 ### Scénarios
 
@@ -140,13 +145,22 @@ Chaque carte a deux faces :
 - Le jeu doit être optimisé pour fonctionner sans ralentissements, même avec 10 joueurs connectés simultanément.
 - Le serveur doit pouvoir gérer un grand nombre de connexions simultanées sans dégradation des performances.
 
-### Fonctionnalités et scénarios avancés
+### Fonctionnalités et scénarios avancés (non implémentées)
+
+- **Tours**
+  - Ajout d'une limite de temps et d'un tour maximum
 
 - **Modes de jeu différents** :
   - Mode solo : un joueur peut s'entraîner tout seul.
   - Mode collaboratif : les joueurs peuvent coopérer pour construire une frise commune et atteindre un objectif collectif.
   - Mode contre-la-montre : les joueurs doivent placer correctement le plus de cartes possibles dans un temps imparti.
   - Mode élimination : les joueurs qui font trop d'erreurs sont éliminés, et le dernier joueur restant gagne.
+
+- **Serveur** :
+  - Reconnexion possible jusqu'à un certain temps
+  - Ajout d'un mode spectateur pour permettre à des utilisateurs de suivre une partie en cours.
+  - Intégration d'un chat en ligne pour permettre aux joueurs de communiquer pendant la partie.
+  - Possibilité de créer des parties publiques et rejoindre des parties à partir d'une liste de serveurs.
 
 - **Personnalisation** :
   - Les joueurs peuvent créer et ajouter leurs propres cartes historiques.
