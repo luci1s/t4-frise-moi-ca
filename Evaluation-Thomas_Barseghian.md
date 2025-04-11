@@ -27,24 +27,39 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 # Propositions d'amélioration du cahier des charges
 
 – Relire le cahier des charges pour enlever les fautes (une phrase est en double).
+
 – L’explication des deux faces des cartes est peu précise : pourquoi la carte possède-t-elle deux faces ? Il faut l’expliquer.
+
 – Comment fonctionne le système de partie publique ? Comment rejoint-on une partie publique ? A-t-on des lobbys que nous allons rejoindre ?
+
 – Faire une partie avec les fonctionnalités non implémentées dans le prototype et les problèmes non réglés pour l'instant (exemple : il n’y a pas de partie publique dans le prototype, il n'y a pas de chat, ...).
+
 – Le QR code pour rejoindre la partie n’est pas mentionné.
+
 – Une capture d’écran d’une partie en cours serait intéressante.
 
 # Propositions d'amélioration du jeu
 
 – Le jeu ne s’arrête pas si on atteint le nombre de points nécessaire ? Il faudrait sûrement une limite de nombre de tours.
+
 – Sélection du nombre de joueurs max avec des flèches. On peut écrire dans ce composant mais le 0 initial ne peut pas être effacé.
+
 – L’affichage pour téléphone doit être retravaillé.
+
 – Le jeu est fait sur des sockets, donc recharger la page ou changer de page fait quitter la partie.
+
 – L’affichage du jeu sur Chrome n’est pas bon.
+
 – Il faudrait afficher le numéro de son tour.
+
 – Mettre une limite de temps par tour (peut-être une option durant la création de la partie ?)
+
 – Il faut cliquer sur la pioche pour prendre la carte (et comme on ne sait pas quand c’est notre tour, on est obligé de cliquer tout le temps pour savoir si on doit jouer ou pas).
+
 – La carte qui se pose n’affiche pas la date de l’événement.
+
 – Quand on pose une carte, dire si on a mis la bonne réponse ou non (on ne voit que nos points qui bougent ou non).
+
 – Il y a des cartes avec rien dessus, il faudrait gérer le problème.
 
 ## Grille d'évaluation T2 (à remplir par les membres du groupe T4)
